@@ -1,0 +1,5 @@
+# Tài liệu gốc và kết quả chuyển đổi không đưa lên Git
+input/*
+!input/.gitkeep
+output/*
+!output/.gitkeep
